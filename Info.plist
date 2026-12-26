@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleExecutable</key><string>MiniIsland</string>
+	<key>CFBundleIconFile</key><string>AppIcon</string>
+	<key>CFBundleIdentifier</key><string>com.iacopobellavite.MiniIsland</string>
+	<key>CFBundleName</key><string>MiniIsland</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>0.24.1</string>
+	<key>CFBundleVersion</key><string>1</string>
+	<key>LSMinimumSystemVersion</key><string>14.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSDesktopFolderUsageDescription</key><string>To show your new screenshots on the shelf.</string>
+	<key>NSAppleEventsUsageDescription</key><string>MiniIsland reads the current song and controls playback in Spotify or Apple Music.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key><string>MiniIsland shows today's events in the to-do card on your desktop.</string>
+	<key>NSLocationUsageDescription</key><string>MiniIsland uses your location for the weather card on your desktop.</string>
+	<key>NSLocationWhenInUseUsageDescription</key><string>MiniIsland uses your location for the weather card on your desktop.</string>
+</dict>
+</plist>
